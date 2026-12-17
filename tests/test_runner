@@ -1,0 +1,4 @@
+#!/bin/bash
+# This script is used to run unit and integration tests for the in-memory-columnar-storage-engine.
+
+make -j$(nproc) check

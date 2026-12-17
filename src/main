@@ -1,0 +1,8 @@
+# This is a placeholder for the main entrypoint file for the in-memory-columnar-storage-engine.
+
+#include <iostream>
+
+int main() {
+    std::cout << "In-memory Columnar Storage Engine is up and running." << std::endl;
+    return 0;
+}
